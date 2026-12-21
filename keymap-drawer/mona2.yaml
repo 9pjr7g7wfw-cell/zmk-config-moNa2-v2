@@ -358,9 +358,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - '&houzinbese'
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&gaiyousyo'
+  - '&gaiyousyo2'
   - '&chains'
   - Sft+4
   - Sft+5
@@ -370,7 +370,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&gaiyousyo'
   - '&rimo'
   - '&zeimu1'
   - '&zeimu2'
@@ -561,3 +561,7 @@ combos:
   k: '&kakko1'
 - p: [10, 13]
   k: F2
+- p: [14, 13]
+  k: Ctl+Gui+LEFT
+- p: [16, 17]
+  k: Ctl+Gui+RIGHT
