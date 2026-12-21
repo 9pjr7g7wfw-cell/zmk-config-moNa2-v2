@@ -252,6 +252,20 @@
             bindings = <&kp LANG1 &kp K &kp A &kp K &kp K &kp O &kp SPACE>;
             label = "KAKKO2";
         };
+
+        gaiyousyo2: gaiyousyo2 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LANGUAGE_2 &kp LS(A) &kp N2 &kp N6 &kp N6 &kp N1 &kp N0 &kp N0 &kp N0 &kp N8 &kp N4 &kp TAB &kp T &kp O &kp U &kp B &kp U &kp N0 &kp N0 &kp N1 &kp RET>;
+            label = "GAIYOUSYO2";
+        };
+
+        houzinbese: houzinbese {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LANGUAGE_2 &kp N1 &kp N2 &kp N1 &kp N0 &kp N0 &kp N2 &kp LS(K) &kp LS(F) &kp LS(U) &kp LS(S) &kp TAB &kp C &kp H &kp I &kp B &kp A &kp T &kp O &kp U &kp B &kp U &kp N4 &kp N3 &kp LS(Z) &kp LS(E) &kp LS(I) &kp AT &kp M &kp O &kp C &kp H &kp I &kp RET>;
+            label = "HOUZINBESE";
+        };
     };
 
     behaviors {
@@ -432,6 +446,16 @@
             bindings = <&kp F2>;
             key-positions = <10 13>;
         };
+
+        windowleft {
+            bindings = <&kp LC(LG(LEFT))>;
+            key-positions = <14 13>;
+        };
+
+        widowright {
+            bindings = <&kp LC(LG(RIGHT))>;
+            key-positions = <16 17>;
+        };
     };
 
     keymap {
@@ -536,10 +560,10 @@
         function_win {
             display-name = "FN_W";
             bindings = <
-&trans  &trans  &trans  &trans  &trans                        &pascal  &kp LS(N7)        &kp LS(N8)        &expart           &TS078
-&trans  &trans  &trans  &trans  &trans            &gaiyousyo  &chains  &kp LS(NUMBER_4)  &kp LS(N5)        &kp LS(NUMBER_6)  &kp LC(LA(DEL))
-&trans  &trans  &trans  &trans  &trans  &rimo     &zeimu1     &zeimu2  &kp LS(NUMBER_1)  &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &zei
-&trans  &trans  &trans  &trans  &trans  &trans    &trans      &trans                                                         &touki
+&trans  &trans  &trans  &trans       &trans                             &pascal  &kp LS(N7)        &kp LS(N8)        &expart           &TS078
+&trans  &trans  &trans  &houzinbese  &trans                &gaiyousyo2  &chains  &kp LS(NUMBER_4)  &kp LS(N5)        &kp LS(NUMBER_6)  &kp LC(LA(DEL))
+&trans  &trans  &trans  &trans       &gaiyousyo  &rimo     &zeimu1      &zeimu2  &kp LS(NUMBER_1)  &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &zei
+&trans  &trans  &trans  &trans       &trans      &trans    &trans       &trans                                                         &touki
             >;
 
             sensor-bindings = <&inc_dec_kp 0 0>;
@@ -554,7 +578,7 @@
 &none  &none  &none     &kp LEFT_SHIFT  &none  &kp LEFT_CONTROL    &none   &none                              &none
             >;
 
-            sensor-bindings = <&inc_dec_kp K_SCROLL_UP K_SCROLL_DOWN>;
+            sensor-bindings = <&inc_dec_kp C_AC_SCROLL_UP C_AC_SCROLL_DOWN>;
         };
 
         ble_win {
